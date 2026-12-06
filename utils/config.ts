@@ -1,6 +1,6 @@
 import logger from './logger.ts'
 
-export type CanonicalHoyoGame = 'genshin' | 'hsr' | 'zzz' | 'hi3' | 'tot'
+export type CanonicalHoyoGame = 'genshin' | 'hsr' | 'zzz' | 'hi3' | 'tot' | 'planet'
 export type CanonicalSkportGame = 'endfield'
 export type CanonicalGame = CanonicalHoyoGame | CanonicalSkportGame
 export type ProviderName = 'hoyolab' | 'skport'
@@ -28,6 +28,7 @@ const SUPPORTED_GAMES: { game: CanonicalGame; provider: ProviderName; aliases: s
   { game: 'zzz', provider: 'hoyolab', aliases: ['zzz', 'zenless', 'zenlesszonezero'] },
   { game: 'hi3', provider: 'hoyolab', aliases: ['hi3', 'honkai', 'honkai3', 'honkai3rd', 'bh3'] },
   { game: 'tot', provider: 'hoyolab', aliases: ['tot', 'themis', 'tearsofthemis', 'nxx'] },
+  { game: 'planet', provider: 'hoyolab', aliases: ['planet', 'petit', 'petitplanet'] },
   { game: 'endfield', provider: 'skport', aliases: ['endfield', 'arknights'] },
 ] as const
 

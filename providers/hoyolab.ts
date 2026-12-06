@@ -47,6 +47,13 @@ const GAMES: Record<CanonicalHoyoGame, HoyoGameConfig> = {
     signgame: null,
     gameId: 0,
   },
+  planet: {
+    name: 'Petit Planet',
+    actId: 'e202611201450041',
+    signUrl: 'https://sg-act-public-api.hoyolab.com/event/luna/hyg/os/sign',
+    signgame: 'hyg',
+    gameId: 10,
+  },
 }
 
 const BASE_HEADERS: Record<string, string> = {
